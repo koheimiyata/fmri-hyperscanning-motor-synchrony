@@ -1,7 +1,7 @@
 # InterSync: fMRI Hyperscanning Study of Interpersonal Motor Synchrony
  
 This repository contains analysis code and behavioral data for an fMRI hyperscanning study of interpersonal motor synchrony.
-The corresponding fMRI dataset is available on OpenNeuro.
+The corresponding fMRI dataset is available on [OpenNeuro (ds007510)](https://openneuro.org/datasets/ds007510).
  
 ---
  
@@ -110,6 +110,16 @@ C4 → C9_SingleBrain_CPM
 ---
  
 ## Data
+
+### fMRI Data
+
+The fMRI dataset is publicly available on OpenNeuro.
+
+- Dataset ID: ds007510
+- URL: https://openneuro.org/datasets/ds007510
+- License: CC0 1.0
+
+### Behavioral Data
  
 The following behavioral data files are included in `Mat_file/`:
  
@@ -132,7 +142,7 @@ The following behavioral data files are included in `Mat_file/`:
  
 If you use this code, please cite:
  
-> Miyata K, Koike T, Tsuchimoto S, Ogasawara K, Tanabe HC, Sadato N & Kudo K. ([Year]). Two-brain networks underlying spontaneous interpersonal motor synchrony during real-time interaction. [Journal]. [DOI]
+> Miyata K, Koike T, Tsuchimoto S, Ogasawara K, Tanabe HC, Sadato N & Kudo K. (2026). Two-brain networks underlying spontaneous interpersonal motor synchrony during real-time interaction: An fMRI hyperscanning study. *Imaging Neuroscience*, in press.
  
 This code is partially based on:
  
