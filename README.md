@@ -1,7 +1,7 @@
 # InterSync: fMRI Hyperscanning Study of Interpersonal Motor Synchrony
  
 This repository contains analysis code and behavioral data for an fMRI hyperscanning study of interpersonal motor synchrony.
-The corresponding fMRI dataset is available on [OpenNeuro (ds007510)](https://openneuro.org/datasets/ds007510).
+The corresponding fMRI dataset is available on OpenNeuro ([ds007510](https://openneuro.org/datasets/ds007510)).
  
 ---
  
