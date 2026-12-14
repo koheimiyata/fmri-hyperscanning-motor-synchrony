@@ -76,8 +76,8 @@ Scripts are prefixed with a letter indicating the analysis stage and should be r
 | `C1_FLevel_CPM.m` | Build and run SPM first-level GLM for CPM (nuisance regression only, no task regressors) |
 | `C2_ResidT2F.m` | Concatenate SPM residuals (Res_*.nii) from Results_CPM into 4D NIfTI files per run |
 | `C3_ConMatrix_Shen268.m` | Compute intra- and inter-brain ROI-to-ROI connectivity matrices using Shen 268 atlas |
-| `C4_Permutation_CPM.m` | Run CPM with leave-one-out cross-validation to predict SI from functional connectivity |
-| `C5_SummarizeMatrix.m` | Summarize CPM positive-mask edges at the canonical network level (Shen 20 networks) |
+| `C4_Permutation_CPM.m` | Run CPM with leave-one-pair-out cross-validation to predict SI from functional connectivity |
+| `C5_SummarizeMatrix.m` | Summarize CPM positive-mask edges at the canonical network level (Shen 10 networks) |
 | `C6_WithinBetween_CPM.m` | Compare CPM performance using full / within-brain only / between-brain only connectivity |
 | `C7_Lesioning_CPM.m` | Assess network necessity via computational lesioning of each Shen functional network |
 | `C8_Isolation_CPM.m` | Assess network sufficiency by running CPM on within-network edge subsets only |
